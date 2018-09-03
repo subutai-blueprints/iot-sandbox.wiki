@@ -10,7 +10,7 @@ Using node-js to test the IoT BP. You are supposed to have an environment runnin
 * Drag a "mqtt" __output__ box to the canvas area
 * Double click the mqtt box to configure it
 * On the side pane, click the pencil button to add a new mqtt broker
-* Connection: Fill with the domain name mapped to port 1883
+* Connection: Fill with the domain name mapped to port 1883. If both containers are in the same environment, you can use the hostname of the container running IoT sandbox instead
 * Security: mqtt username and password
 * Done
 * On mqtt out node side pane, define a topic under "iot" to which data will be sent. I'm using "iot/mqtt" for this test
