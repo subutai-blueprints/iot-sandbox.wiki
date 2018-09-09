@@ -124,7 +124,7 @@ datasources:
   - name: InfluxDB
     type: influxdb
     access: proxy
-    database: site
+    database: iot
     user: grafanausername
     password: grafanapassword
     url: http://localhost:8086
