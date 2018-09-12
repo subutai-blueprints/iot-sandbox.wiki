@@ -6,10 +6,12 @@ Using node-js to test the IoT BP. You are supposed to have an environment runnin
 * Drag an "inject" input box to the canvas area. It becomes automatically "timestamp". Click twice the box to open the right side pane. On "repeat" dropdown, select interval and every 10 seconds.
 * Drag a "function" function box to the canvas area. Connect the output connection of what became the timestamp box to the function's input box. Double click the latter, name it "random" and insert the code below:
 
-`rnd = Math.round ( Math.random() * 1111111111111) ;`
-`//node.error ( rnd );`
-`msg.payload = rnd;`
-`return msg;`
+```
+rnd = Math.round ( Math.random() * 1111111111111) ;
+//node.error ( rnd );
+msg.payload = rnd;
+return msg;
+```
 
 ## test mqtt
 
